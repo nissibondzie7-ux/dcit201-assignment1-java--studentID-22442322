@@ -6,6 +6,10 @@ private String pin;
 private double balance;
  private double withdrawnToday;
  private int transactionCount; 
- public static final double DAILY_LIMIT=5000.0;
-
+ public static final double DAILY_LIMIT=5000.0;     
+public MoMoWallet( String ownerName, String phoneNumber, String pin){
+this.ownerName= ownerName;
+this.phoneNumber=phoneNumber;
+this.pin=pin;
+}
 }
