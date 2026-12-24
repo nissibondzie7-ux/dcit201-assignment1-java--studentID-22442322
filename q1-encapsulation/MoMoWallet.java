@@ -8,6 +8,9 @@ private double balance;
  private int transactionCount; 
  public static final double DAILY_LIMIT=5000.0;     
 public MoMoWallet( String ownerName, String phoneNumber, String pin){
+     if (!phoneNumber.matches ("0\\d{9}")){
+        throw new IllegalArgumentException(" Bad phone number");
+     }
 this.ownerName= ownerName;
 this.phoneNumber=phoneNumber;
 this.pin=pin;
